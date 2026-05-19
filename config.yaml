@@ -1,0 +1,15 @@
+router:
+  port: 8800
+  host: "0.0.0.0"
+  default_route: premium
+
+mimo:
+  base_url: https://platform.xiaomimimo.com/api/v1
+  model: mimo-v2.5-instruct
+  tts_model: mimo-v2.5-tts
+  timeout: 60
+
+premium:
+  base_url: http://localhost:20128/v1
+  model: kr/claude-sonnet-4.5
+  timeout: 120
